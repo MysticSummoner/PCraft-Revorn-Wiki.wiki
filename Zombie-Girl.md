@@ -9,9 +9,9 @@
 * Health Modifier:
 
 # Drops
-## Common
+### Common
 * 2-3 Rotten Flesh
-## Rare
+### Rare
 * 0-1 Iron Ingot
 * 0-1 Carrot
 * 0-1 Potato
