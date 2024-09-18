@@ -1,9 +1,10 @@
 # Zombie Girl
 
 # Stats
+### Main
 * Health: 20
 * Natural Armor: 4 (+5 Weight Gain 1, +5 Weight Gain 2)
-
+### Vore
 * Swallow Chance:
 * Swallow Threshold:
 * Health Modifier:
