@@ -1,0 +1,1 @@
+This is the main page for the custom mechanics in PCraft. To learn more about one, click its respective link below
