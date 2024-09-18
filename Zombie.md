@@ -1,4 +1,5 @@
-# Zombie Girl
+# Zombie
+* Gender: Female
 
 # Stats
 ### Main
@@ -16,3 +17,6 @@
 * 0-1 Iron Ingot
 * 0-1 Carrot
 * 0-1 Potato
+
+# Description
+The Zombie is a hostile Overworld predator.
