@@ -1,6 +1,3 @@
-# Zombie
-* Gender: Female
-
 # Stats
 ### Main
 * Health: 20
