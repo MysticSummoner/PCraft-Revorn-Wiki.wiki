@@ -3,4 +3,4 @@
 * Mobs
 * Items
 * Blocks
-* P[Potion Effects](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Potion-Effects)
+* [Potion Effects](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Potion-Effects)
