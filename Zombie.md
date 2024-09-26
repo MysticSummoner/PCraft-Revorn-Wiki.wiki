@@ -8,8 +8,8 @@
 * Swallow Threshold: 0% - 5% (-5% per WG)
 * Health Modifier: 1.25 (+0.05 per WG)
 ### Digestion
-* Difficult Struggle Chance: 15%-25% (+10% per WG)
-* Struggles Needed: 7 - 12 (+2 per WG)
+* Difficult Struggle Chance: 15% - 25% (+10% per WG)
+* Struggles Needed: 7 - 12 (+1 - +2 per WG)
 * Initial Acids Rate: 4 (+0.75 per WG)
 * Max Acids Rate: 12 (+1.5 per WG)
 * Acid Rate Increment 0.04/tick (+0.01/tick per WG)
@@ -26,4 +26,4 @@
 The Zombie is a hostile Overworld predator. Only female variants can be found currently. Being a common enemy, the zombie doesn't pose much of a threat, though be careful not to underestimate her as that can be a quick way to find yourself wobbling on her hips. 
 
 # Variants
-Some Zombies can spawn with Iron, Gold, or Diamond belly piercings and will keep these forever.
+Some Zombies have a chance to spawn with Iron (10%), Gold (5%), or Diamond (1%) belly piercings and will keep these forever.
