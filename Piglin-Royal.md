@@ -35,7 +35,7 @@ The Piglin Royal has 4 unique abilities, each of which make it a dangerous foe t
 ### Heavy Stomp
 Every 15 seconds, the Royal will lift its leg up and then stomp the ground. This will only hit grounded players, so those that jump before it will be able to dodge it. If it hits a player, they take 7 damage and are then knocked upwards and towards the Royal. During the few seconds after their stomp, any player that enters the airspace above their head will be eaten, regardless if it is from the stomp or not. The velocity at which the player is launched towards the royal increases as their distance from the Royal increases. This attack's current cooldown decreases by 1.5 seconds whenever the Royal is attacked.
 ### Summon Binding Ring
-Every 16 seconds, the Royal will summon a Binding Ring which will chase after any nearby players. If it manages to hit them, they will become Bound and will be pulled towards the Piglin Royal's mouth for its duration where they will more than likely be eaten.
+Every 16 seconds, the Royal will summon a [Binding Ring](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Binding-Ring) which will chase after any nearby players. If it manages to hit them, they will become Bound and will be pulled towards the Piglin Royal's mouth for its duration where they will more than likely be eaten.
 ### Summon Reinforcements'
 Every 22 seconds, the Royal will summon two Piglin to assist it.
 ### Health Threshold Summons
