@@ -26,4 +26,4 @@
 The Zombie is a hostile Overworld predator. Only female variants can be found currently. Being a common enemy, the zombie doesn't pose much of a threat, though be careful not to underestimate her as that can be a quick way to find yourself wobbling on her hips. 
 
 # Variants
-Some Zombies can spawn
+Some Zombies can spawn with Iron, Gold, or Diamond belly piercings and will keep these forever.
