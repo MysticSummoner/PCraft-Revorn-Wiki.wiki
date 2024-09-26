@@ -22,7 +22,18 @@
 * 1 Red/Brown Mushroom (Mushroom Variants)
 
 # Description
-The Vinemaiden is a hostile Overworld predator. They spawn buried in the ground and will only pop out when something that they hunt draws near. They will attack Players, Cows, Sheep, Pigs, Goats, Wolves, Pillagers, and Vindicators. The won't target any of the animals in this list if they are full.
+The Vinemaiden is a hostile Overworld predator. They spawn buried in the ground and will only pop out when something that they hunt draws near. They will attack Players, Cows, Sheep, Pigs, Goats, Wolves, Pillagers, and Vindicators. The won't target any of the animals in this list if they are full. Vinemaidens will spawn in [Meadows](https://minecraft.wiki/w/Meadow), [Flower Forests](https://minecraft.wiki/w/Flower_Forest), [Swamps](https://minecraft.wiki/w/Swamp), [Old Growth Spruce and Pine Taigas](https://minecraft.wiki/w/Old_Growth_Taiga), and [Mushroom Fields](https://minecraft.wiki/w/Mushroom_Fields).
+
+# Taming
 
 # Variants
-Vinemaidens can spawn as any flower type that naturally spawns, except for tulips. The biome they spawn in determines what type of flowers they can be disguised as. Vinemaidens that spawn in [Old Growth Spruce and Pine Taigas](https://minecraft.wiki/w/Old_Growth_Taiga) will be disguised as sweet berry bushes and Vinemaidens that spawn in [Mushroom Fields](https://minecraft.wiki/w/Mushroom_Fields) spawn as red or brown mushrooms.
+### Flower
+Vinemaidens can spawn as any flower type that naturally spawns, except for tulips. The biome they spawn in determines what type of flowers they can be disguised as. [Meadows](https://minecraft.wiki/w/Meadow) and [Flower Forests](https://minecraft.wiki/w/Flower_Forest) will will spawn Vinemaidens disguised as Poppies, Dandelions, Azure Bluets, Oxeye Daises, and Cornflowers (with Lilies of the Valley only spawning in Flower Forests). [Swamps](https://minecraft.wiki/w/Swamp) will only spawn Blue Orchid Variants. Any biomes that are not in the Vinemaiden's natural spawning biomes will only spawn Poppy, Dandelion, and Allium variants.
+
+### Sweet Berry
+![Sweet Berry Vinemaiden](https://c10.patreonusercontent.com/4/patreon-media/p/post/112779569/73bbebe275694bf7884ad348dc1be2a8/eyJxIjoxMDAsIndlYnAiOjB9/1.png?token-time=1728604800&token-hash=bKPESPNatlMki_xfsBb-f_kuYwPuOD9xDvO9A1c1eJM%3D)
+Vinemaidens that spawn in [Old Growth Spruce and Pine Taigas](https://minecraft.wiki/w/Old_Growth_Taiga) will be disguised as sweet berry bushes. Bonemealing these variants will have them drop Sweet Berries.
+
+### Mushroom
+![Red Mushroom Vinemaiden](https://c10.patreonusercontent.com/4/patreon-media/p/post/112779569/364b6e2e163945e389acee2abddf98b7/eyJxIjoxMDAsIndlYnAiOjB9/1.png?token-time=1728604800&token-hash=kk8N9v8AJeYPbZZYQOgDP2c1F8xhsbCqkBtAxxC8mD8%3D)
+Vinemaidens that spawn in [Mushroom Fields](https://minecraft.wiki/w/Mushroom_Fields) spawn as red or brown mushrooms. Bonemealing them will drop their respective Mushrooms. Vinemaidens of any kind will not hunt Mooshrooms.
