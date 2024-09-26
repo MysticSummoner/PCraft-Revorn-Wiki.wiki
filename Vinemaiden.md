@@ -25,6 +25,10 @@
 The Vinemaiden is a hostile Overworld predator. They spawn buried in the ground and will only pop out when something that they hunt draws near. They will attack Players, Cows, Sheep, Pigs, Goats, Wolves, Pillagers, and Vindicators. The won't target any of the animals in this list if they are full. Vinemaidens will spawn in [Meadows](https://minecraft.wiki/w/Meadow), [Flower Forests](https://minecraft.wiki/w/Flower_Forest), [Swamps](https://minecraft.wiki/w/Swamp), [Old Growth Spruce and Pine Taigas](https://minecraft.wiki/w/Old_Growth_Taiga), and [Mushroom Fields](https://minecraft.wiki/w/Mushroom_Fields).
 
 # Taming
+To be tamed, Vinemaidens must meet 3 criteria:
+* They must be currently digesting something
+* Them must be under the Glowberry High effect
+* The player must right click them with Bonemeal
 
 # Variants
 ### Flower
