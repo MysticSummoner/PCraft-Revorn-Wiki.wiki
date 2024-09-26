@@ -4,12 +4,12 @@
 * Health: 20
 * Natural Armor: 4 (+5 per WG)
 ### Swallowing
-* Base Swallow Chance: 12%-20% (+5% per WG)
-* Swallow Threshold: 0%-5% (-5% per WG)
+* Base Swallow Chance: 12% - 20% (+5% per WG)
+* Swallow Threshold: 0% - 5% (-5% per WG)
 * Health Modifier: 1.25 (+0.05 per WG)
 ### Digestion
 * Difficult Struggle Chance: 15%-25% (+10% per WG)
-* Struggles Needed: 7-12 (+2 per WG)
+* Struggles Needed: 7 - 12 (+2 per WG)
 * Initial Acids Rate: 4 (+0.75 per WG)
 * Max Acids Rate: 12 (+1.5 per WG)
 * Acid Rate Increment 0.04/tick (+0.01/tick per WG)
