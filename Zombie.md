@@ -23,4 +23,7 @@
 * 0-1 Potato
 
 # Description
-The Zombie is a hostile Overworld predator. Only female variants can be found currently. Being a common enemy, the zombie doesn't pose much of a threat, though be careful not to underestimate her as that can be a quick way to find yourself wobbling on her hips.
+The Zombie is a hostile Overworld predator. Only female variants can be found currently. Being a common enemy, the zombie doesn't pose much of a threat, though be careful not to underestimate her as that can be a quick way to find yourself wobbling on her hips. 
+
+# Variants
+Some Zombies can spawn
