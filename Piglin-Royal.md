@@ -1,3 +1,4 @@
+![Piglin Royal with two Piglin Brutes](https://c10.patreonusercontent.com/4/patreon-media/p/post/112779569/18ab544905d64e16b9133d97cb75a8f9/eyJxIjoxMDAsIndlYnAiOjB9/1.png?token-time=1728604800&token-hash=QvNofwUqv1_z65P9s1g2fjDLdB_wx6vArvQJ674BTBE%3D)
 # Stats
 ### Main
 * Health: 150
