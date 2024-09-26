@@ -28,4 +28,15 @@
 * 7-23 Leather
 
 # Description
-The Vinemaiden is a hostile Overworld predator. They spawn buried in the ground and will only pop out when something that they hunt draws near. They will attack Players, Cows, Sheep, Pigs, Goats, Wolves, Pillagers, and Vindicators. The won't target any of the animals in this list if they are full. Vinemaidens will spawn in [Meadows](https://minecraft.wiki/w/Meadow), [Flower Forests](https://minecraft.wiki/w/Flower_Forest), [Swamps](https://minecraft.wiki/w/Swamp), [Old Growth Spruce and Pine Taigas](https://minecraft.wiki/w/Old_Growth_Taiga), and [Mushroom Fields](https://minecraft.wiki/w/Mushroom_Fields).
+The Piglin Royal is a boss mob found in Royal Castle Remnants in the Nether. Players that are within 20 blocks of one will gain Piglin's Decree, making them unable to place any blocks and unable to mine any blocks normally found in the castle remnants. Similar to Piglin Brutes, the Piglin Royal does not care if a player is wearing gold or not and will instantly aggro when they get close enough. A Piglin Royal that has been aggro'd will be permanently aggro'd and will never stop acting like a player is present.
+
+# Abilities
+The Piglin Royal has 4 unique abilities, each of which make it a dangerous foe to fight.
+### Heavy Stomp
+Every 15 seconds, the Royal will lift its leg up and then stomp the ground. This will only hit grounded players, so those that jump before it will be able to dodge it. If it hits a player, they take 7 damage and are then knocked upwards and towards the Royal. During the few seconds after their stomp, any player that enters the airspace above their head will be eaten, regardless if it is from the stomp or not. The velocity at which the player is launched towards the royal increases as their distance from the Royal increases. This attack's current cooldown decreases by 1.5 seconds whenever the Royal is attacked.
+### Summon Binding Ring
+Every 16 seconds, the Royal will summon a Binding Ring which will chase after any nearby players. If it manages to hit them, they will become Bound and will be pulled towards the Piglin Royal's mouth for its duration where they will more than likely be eaten.
+### Summon Reinforcements'
+Every 22 seconds, the Royal will summon two Piglin to assist it.
+### Health Threshold Summons
+At 65% health and 35% health, the Royal will instantly summon 3 entities to assist it. The first is a Shielding Ring, which will make the Royal immune to all forms of damage and will heal it for 1 health a second until it is destroyed. The other two are two Piglin Brutes.
