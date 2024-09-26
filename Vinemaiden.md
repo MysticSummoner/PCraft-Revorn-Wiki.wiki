@@ -24,4 +24,4 @@
 The Vinemaiden is a hostile Overworld predator. They spawn buried in the ground and will only pop out when something that they hunt draws near. They will attack Players, Cows, Sheep, Pigs, Goats, Wolves, Pillagers, and Vindicators. The won't target any of the animals in this list if they are full.
 
 # Variants
-Vinemaidens can spawn as any flower type that naturally spawns, except for tulips. The biome they spawn in determines what type of flowers they can be disguised as. Vinemaidens that spawn in Old Growth Spruce and Pine Taigas will be disguised as sweet berry bushes and Vinemaidens that spawn in Mushroom Fields spawn as red or brown mushrooms.
+Vinemaidens can spawn as any flower type that naturally spawns, except for tulips. The biome they spawn in determines what type of flowers they can be disguised as. Vinemaidens that spawn in [Old Growth Spruce and Pine Taigas](https://minecraft.wiki/w/Old_Growth_Taiga) will be disguised as sweet berry bushes and Vinemaidens that spawn in Mushroom Fields spawn as red or brown mushrooms.
