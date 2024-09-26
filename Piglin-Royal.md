@@ -39,4 +39,4 @@ Every 16 seconds, the Royal will summon a [Binding Ring](https://github.com/Myst
 ### Summon Reinforcements'
 Every 22 seconds, the Royal will summon two Piglin to assist it.
 ### Health Threshold Summons
-At 65% health and 35% health, the Royal will instantly summon 3 entities to assist it. The first is a Shielding Ring, which will make the Royal immune to all forms of damage and will heal it for 1 health a second until it is destroyed. The other two are two Piglin Brutes. Once passed, these two health thresholds cannot reactivate, even if the Royal heals back past them.
+At 65% health and 35% health, the Royal will instantly summon 3 entities to assist it. The first is a [Shielding Ring](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Shielding-Ring), which will make the Royal immune to all forms of damage and will heal it for 1 health a second until it is destroyed. The other two are two Piglin Brutes. Once passed, these two health thresholds cannot reactivate, even if the Royal heals back past them.
