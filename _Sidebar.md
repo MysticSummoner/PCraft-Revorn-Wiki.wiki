@@ -4,7 +4,7 @@
 * Swallowing
 * [Struggles](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Struggling)
 * [Digestion](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Digestion)
-* Stomach Inventory
+* [Stomach Storage](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Stomach-Storage)
 * Weight Gain
 ### Mobs
 * Piglin Royal
