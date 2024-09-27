@@ -9,4 +9,4 @@
 * Regurgitation Armor
 * Regurgitation Sickness
 * Regurgitation Stench
-* Softened
+* [Softened](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Softened)
