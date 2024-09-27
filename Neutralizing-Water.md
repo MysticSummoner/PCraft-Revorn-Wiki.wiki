@@ -4,6 +4,6 @@ The Carbonated Water bottle can be fed to a pred that is either tamed to the pla
 # Neutralized Acids (Effect)
 Preds with this effect will be unable to make any digestion progress while it is active.
 # Recipe
-Ingredients: Glowstone, Thick Potion
+Ingredients: Glowstone, Thick Potion (Gotten from brewing Glowstone into Water Bottles)
 
 ![Neutralizing Water Recipe](https://c10.patreonusercontent.com/4/patreon-media/p/post/112800945/14f6bfc4f1c24000bf7a2db17db82058/eyJxIjoxMDAsIndlYnAiOjB9/1.png?token-time=1728691200&token-hash=VkjeTbSvmboAWKZkxGtICscjZCQa6PNvJHPoZZMyYfQ%3D)
