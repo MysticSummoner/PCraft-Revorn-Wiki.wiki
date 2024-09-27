@@ -8,5 +8,5 @@
 # Natural
 * [Regurgitation Armor](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Regurgitation-Armor)
 * Regurgitation Sickness
-* Regurgitation Stench
+* [Regurgitation Stench](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Regurgitation-Stench)
 * [Softened](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Softened)
