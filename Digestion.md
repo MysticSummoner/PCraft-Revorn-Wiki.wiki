@@ -10,4 +10,4 @@ For example, a Zombie has an Initial Digestion rate of 4, an acid incriment rate
 If a prey has the Softened effect when they are eaten, digestion will start with 1000 progress (10%) already made per level of the effect.
 
 # Losing Items
-At the moment true digestion starts (10,000 progress is met/exceeded), any mobs currently in the pred's stomach will have all of their items slip into the predator's stomach inventory.
+At the moment true digestion starts (10,000 progress is met/exceeded), any mobs currently in the pred's stomach will have all of their items slip into the predator's [stomach inventory](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Stomach-Storage).
