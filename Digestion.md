@@ -7,7 +7,7 @@ Digestion occurs when the digestion progress value reaches 10,000. Every tick, t
 For example, a Zombie has an Initial Digestion rate of 4, an acid incriment rate of 0.04, and a max acids rate of 12. This means that starting with the first tick, the digestion progress will increase by 4, 4.04, 4.08, 4.12, 4.16, ... , all the way until it caps out at 12 a tick.
 
 # Softened Influence
-If a prey has the Softened effect when they are eaten, digestion will start with 1000 progress (10%) already made per level of the effect.
+If a prey has the [Softened](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Softened) effect when they are eaten, digestion will start with 1000 progress (10%) already made per level of the effect.
 
 # Losing Items
 At the moment true digestion starts (10,000 progress is met/exceeded), any mobs currently in the pred's stomach will have all of their items slip into the predator's [stomach inventory](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Stomach-Storage).
