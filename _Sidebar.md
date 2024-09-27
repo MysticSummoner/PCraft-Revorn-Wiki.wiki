@@ -1,4 +1,4 @@
-# Home
+# [Home](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki)
 ## [Mechanics and Keybinds](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Mechanics-and-Keybinds)
 * [Struggle Directions](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Struggle-Directions)
 * Swallowing
