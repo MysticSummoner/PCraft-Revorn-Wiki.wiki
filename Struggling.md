@@ -9,3 +9,5 @@ For most preds, the player has 3 seconds to press the required inputs, though th
 
 # Escape
 The player will never know how close they are to escaping until they reach the struggle limit and fully escape. Upon escaping, they will gain Regurgitation Armor, Regurgitation Stench, and potentially [Softened](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Softened) (depending on how digested they were). Meanwhile, their former predator will gain Regurgitation Sickness.
+
+Prey can also be freed if the predator is slain. Normal mobs will never be able to escape on their own, so if a player wants the eaten mob back, they will have to kill the predator. This also means that if a pet manages to kill a predator that ate its owner, its owner would be freed. Both of these scenarios can be a bit tricky though as predators gain a natural 22% damage reduction while sporting a full gut.
