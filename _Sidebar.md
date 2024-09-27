@@ -13,6 +13,6 @@
 ### Bosses
 * [Piglin Royal](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Piglin-Royal)
 ## Other
-### Items
+### [Items](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Items)
 ### Blocks
 ### Potion Effects
