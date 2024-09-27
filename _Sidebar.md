@@ -5,6 +5,7 @@
 * Struggles
 * Digestion
 * Stomach Inventory
+* Weight Gain
 ### Mobs
 * Piglin Royal
 * Vinemaiden
