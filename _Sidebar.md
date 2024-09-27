@@ -6,12 +6,13 @@
 * [Digestion](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Digestion)
 * [Stomach Storage](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Stomach-Storage)
 * Weight Gain
-### [Mobs](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Mobs)
-Hostile
+## [Mobs](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Mobs)
+### Hostile
 * Vinemaiden
 * Piglin Royal
-Bosses
+### Bosses
 * Piglin Royal
+## Other
 ### Items
 ### Blocks
 ### Potion Effects
