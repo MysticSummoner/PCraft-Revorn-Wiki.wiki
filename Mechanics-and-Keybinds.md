@@ -5,6 +5,7 @@ This page details some of the Important Mechanics and Keybinds in the Mod
 
 # Mechanics
 * Swallowing
+* Struggling
 * Digestion
 * Stomach Storage
 * Weight Gain
