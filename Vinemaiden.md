@@ -27,7 +27,7 @@ The Vinemaiden is a hostile Overworld predator. They spawn buried in the ground 
 # Taming
 To be tamed, Vinemaidens must meet 3 criteria:
 * They must be currently digesting something
-* Them must be under the Glowberry High effect
+* They must be under the Glowberry High effect
 * The player must right click them with Bonemeal
 If all three of these are met, the Vinemaiden will be tamed. From there the player can right click her to cycle between modes of Following, Wandering, and Waiting. Right clicking them with Bonemeal will consume that Bonemeal and generate an item matching their foliage disguiuse (flower/sweet berry/mushroom).
 
