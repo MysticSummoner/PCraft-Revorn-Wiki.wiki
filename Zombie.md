@@ -12,7 +12,7 @@
 * Struggles Needed: 7 - 12 (+1 - +2 per WG)
 * Initial Acids Rate: 4 (+0.75 per WG)
 * Max Acids Rate: 12 (+1.5 per WG)
-* Acid Rate Increment 0.04/tick (+0.01/tick per WG)
+* Acid Rate Increment: 0.04/tick (+0.01/tick per WG)
 
 # Drops
 ### Common
