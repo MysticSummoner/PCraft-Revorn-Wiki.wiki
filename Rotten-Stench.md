@@ -4,4 +4,5 @@
 Mobs with this effect will have their health threshold on attempts to be eaten increased by 7.5% per level. Some future preds may ignore this effect or instead like the smell and have the effect be inverted.
 # Recipe
 Ingredients: Rotten Flesh, Awkward Potion
+
 ![Potion of Stench Recipe](https://c10.patreonusercontent.com/4/patreon-media/p/post/112800945/dbf93ca8c2b84f3d8a1a49c423873789/eyJxIjoxMDAsIndlYnAiOjB9/1.png?token-time=1728691200&token-hash=OyGlRbFPagQ4_uGHS00fL12VYvfHBV6kqISZJdntU-8%3D)
