@@ -1,6 +1,6 @@
 # Welcome to the PCraft-Revorn-Wiki!
 ## Pages
-* Mechanics and Keybinds
+* [Mechanics and Keybinds](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Mechanics-and-Keybinds)
 * [Mobs](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Mobs)
 * [Items](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Items)
 * Blocks
