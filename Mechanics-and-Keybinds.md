@@ -1,7 +1,7 @@
 This page details some of the Important Mechanics and Keybinds in the Mod
 
 # Keybinds
-* Struggle Directions
+* [Struggle Directions](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Struggle-Directions)
 
 # Mechanics
 * Swallowing
