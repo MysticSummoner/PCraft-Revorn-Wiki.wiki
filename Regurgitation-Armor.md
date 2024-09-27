@@ -1,2 +1,2 @@
 # Overview
-A mob with this effect is fully immune to damage. All prey is given this effect for 1.75 seconds upon escaping from a pred's stomach.
+A mob with this effect is fully immune to damage. All prey is given this effect for 1.75 seconds upon escaping from a predator's stomach. This effect will not appear in the target's effect list.
