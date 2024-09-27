@@ -1,0 +1,2 @@
+# Use
+The Glowberry Fermentation Barrel is a barrel-like block containing 9 item slots. When a Glowberry Juice is placed inside, it will slowly begin to age and, over the course of 1 full day (20 minutes) will age into Fermented Glowberry juice.
