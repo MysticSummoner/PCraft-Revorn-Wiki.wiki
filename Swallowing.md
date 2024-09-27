@@ -7,7 +7,7 @@ Armor will naturally increase the target's health threshold by 1.5% per point of
 
 Because of this, some predators (such as the Vinemaiden), can have a negative swallow threshold. This simply means that armor's effectiveness against the pred is taken away slightly. For example, a full diamond player with their extra 30% swallow threshold bonus, going up against a -12% swallow threshold vinemaiden, would have a combined 18% swallow threshold, much less than what their armor should have given them.
 
-[Delectable Scent](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Delicious-Scent) will decrease the combined swallow threshold by 7.5% per level and Rotten Stench will increase it by 7.5% per level.
+[Delectable Scent](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Delectable-Scent) will decrease the combined swallow threshold by 7.5% per level and Rotten Stench will increase it by 7.5% per level.
 
 Combined swallow threshold values of 0 or less mean the pred always has a chance to eat their target.
 # Swallow Chance
@@ -15,4 +15,4 @@ Once the swallow threshold is met, it is first referenced against the predator's
 
 The first is the health modifier, this is a stat the predator will have, it simply determines how much the swallow chance increases for each 1% of health the target is under the health threshold by. If a target is 10% health under their health threshold and the predator trying to eat them has a health modifier for 1.25, it means that predator has a 12.5% increased chance to eat their target.
 
-The second is the Delectable Scent and Rotten Stench effects. [Delectable Scent](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Delicious-Scent) increases the chance by 7.5% per level and Rotten Stench decreases the chance by 7.5% per level.
+The second is the Delectable Scent and Rotten Stench effects. [Delectable Scent](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Delectable-Scent) increases the chance by 7.5% per level and Rotten Stench decreases the chance by 7.5% per level.
