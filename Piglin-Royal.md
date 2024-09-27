@@ -10,7 +10,7 @@
 * Struggles Needed: 13
 * Initial Acids Rate: 5
 * Max Acids Rate: 15
-* Acid Rate Increment 0.06/tick
+* Acid Rate Increment: 0.06/tick
 
 # Drops
 ### Loot Pool 1
