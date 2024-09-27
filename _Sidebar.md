@@ -11,7 +11,7 @@
 * [Vinemaiden](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Vinemaiden)
 * [Zombie](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Zombie)
 ### Bosses
-* Piglin Royal
+* [Piglin Royal](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Piglin-Royal)
 ## Other
 ### Items
 ### Blocks
