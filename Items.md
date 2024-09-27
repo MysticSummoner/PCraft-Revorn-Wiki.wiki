@@ -1,0 +1,7 @@
+PCraft currently has 3 items
+
+# Items
+* Carbonated Water Bottle
+* Glowberry Juice Bottle
+  * Fermented Glowberry Juice Bottle
+* Neutralizing Water Bottle
