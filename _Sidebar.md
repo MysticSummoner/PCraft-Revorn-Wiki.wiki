@@ -8,7 +8,7 @@
 * Weight Gain
 ## [Mobs](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Mobs)
 ### Hostile
-* Vinemaiden
+* [Vinemaiden](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Vinemaiden)
 * Piglin Royal
 ### Bosses
 * Piglin Royal
