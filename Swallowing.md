@@ -5,7 +5,7 @@ Before anything else can be explained, the swallow threshold needs to be explain
 
 Armor will naturally increase the target's health threshold by 1.5% per point of armor (30% at 20 armor points). So, if a full diamond or netherite player was attacked from the same zombie from the previous example (natural 5% swallow threshold), the total swallow threshold would be 35%, meaning the target player would need to be 65% health or lower for there to even be a chance to be swallowed.
 
-Because of this, some predators (such as the Vinemaiden), can have a negative swallow threshold. This simply means that armor's effectiveness against the pred is taken away slightly. For example, a full diamond player with their extra 30% swallow threshold bonus, going up against a -12% swallow threshold vinemaiden, would have a combined 18% swallow threshold, much less than what their armor should have given them.
+Because of this, some predators (such as the [Vinemaiden](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Vinemaiden)), can have a negative swallow threshold. This simply means that armor's effectiveness against the pred is taken away slightly. For example, a full diamond player with their extra 30% swallow threshold bonus, going up against a -12% swallow threshold vinemaiden, would have a combined 18% swallow threshold, much less than what their armor should have given them.
 
 [Delectable Scent](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Delectable-Scent) will decrease the combined swallow threshold by 7.5% per level and [Rotten Stench](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Rotten-Stench) will increase it by 7.5% per level.
 
