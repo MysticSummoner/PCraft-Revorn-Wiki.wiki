@@ -1,5 +1,6 @@
 # Welcome to the PCraft-Revorn-Wiki!
 ## Pages
+* Mechanics and Keybinds
 * Mobs
 * Items
 * Blocks
