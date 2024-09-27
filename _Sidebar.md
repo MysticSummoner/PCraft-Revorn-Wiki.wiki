@@ -9,7 +9,7 @@
 ## [Mobs](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Mobs)
 ### Hostile
 * [Vinemaiden](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Vinemaiden)
-* Piglin Royal
+* Zombie
 ### Bosses
 * Piglin Royal
 ## Other
