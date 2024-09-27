@@ -3,4 +3,4 @@ PCraft currently has 3 items
 # Items
 * [Carbonated Water Bottle](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Carbonated-Water-Bottle)
 * [Glowberry Juice Bottle & Fermented Glowberry Juice Bottle](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Glowberry-Juice-Bottle-&-Fermented-Glowberry-Juice-Bottle)
-* Neutralizing Water
+* [Neutralizing Water](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Neutralizing-Water)
