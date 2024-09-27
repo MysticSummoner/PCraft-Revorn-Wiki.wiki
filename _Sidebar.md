@@ -16,3 +16,5 @@
 ### [Items](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Items)
 ### [Blocks](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Blocks)
 ### [Potion Effects](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Potion-Effects)
+## Technical
+### Changelogs
