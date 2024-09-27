@@ -5,7 +5,7 @@ This page details some of the Important Mechanics and Keybinds in the Mod
 
 # Mechanics
 * Swallowing
-* Struggling
+* [Struggling](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Struggling)
 * [Digestion](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Digestion)
 * Stomach Storage
 * Weight Gain
