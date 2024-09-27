@@ -1,7 +1,7 @@
 # [Home](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki)
 ## [Mechanics and Keybinds](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Mechanics-and-Keybinds)
 * [Struggle Directions](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Struggle-Directions)
-* Swallowing
+* [Swallowing](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Swallowing)
 * [Struggles](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Struggling)
 * [Digestion](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Digestion)
 * [Stomach Storage](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Stomach-Storage)
