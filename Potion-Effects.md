@@ -1,10 +1,10 @@
 # Brewable
-* [Rotten Stench](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Rotten-Stench)
-* [Delicious Scent](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Delicious-Scent)
 * [Acid Resistance](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Acid-Resistance)
+* [Delicious Scent](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Delicious-Scent)
 * [Glowberry High](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Glowberry-High)
+* [Rotten Stench](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Rotten-Stench)
 # Natural
 * Regurgitation Armor
-* Regurgitation Stench
 * Regurgitation Sickness
+* Regurgitation Stench
 * Softened
