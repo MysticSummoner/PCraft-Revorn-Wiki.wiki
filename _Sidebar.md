@@ -1,6 +1,6 @@
 # Home
 ## [Mechanics and Keybinds](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Mechanics-and-Keybinds)
-* Struggle Directions
+* [Struggle Directions](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Struggle-Directions)
 * Swallowing
 * Struggles
 * Digestion
