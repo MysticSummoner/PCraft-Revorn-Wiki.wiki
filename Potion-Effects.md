@@ -6,7 +6,7 @@
 * [Neutralized Acids](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Neutralizing-Water)
 * [Rotten Stench](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Rotten-Stench)
 # Natural
-* Regurgitation Armor
+* [Regurgitation Armor](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Regurgitation-Armor)
 * Regurgitation Sickness
 * Regurgitation Stench
 * [Softened](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Softened)
