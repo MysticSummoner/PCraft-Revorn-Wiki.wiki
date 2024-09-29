@@ -5,4 +5,4 @@
 * Natural Armor: 16
 
 # Description
-Shielding Rings are flying entities that spawn whenever a [Piglin Royal](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Piglin-Royal) falls below 65% and 35% health for the first time. They will try and avoid the player and grant the Royal a shielding effect that makes them immune to all sources of damage while also healing them for 1 health a second.
+Shielding Rings are flying entities that spawn whenever a [Piglin Royal](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Piglin-Royal) falls below 65% and 35% health for the first time. They are on a 17 second timer and will begin flashing when there is less than 10 seconds left on their duration. If they reach the end of their timer, they will explode which will destroy them, but will also instantly bind any nearby players.
