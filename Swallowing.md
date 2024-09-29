@@ -15,6 +15,6 @@ Once the swallow threshold is met, it is first referenced against the predator's
 
 The first is the health modifier, this is a stat the predator will have, it simply determines how much the swallow chance increases for each 1% of health the target is under the health threshold by. If a target is 10% health under their health threshold and the predator trying to eat them has a health modifier for 1.25, it means that predator has a 12.5% increased chance to eat their target.
 
-The second is the Delectable Scent and Rotten Stench effects. [Delectable Scent](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Delectable-Scent) increases the chance by 7.5% per level and [Rotten Stench](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Rotten-Stench) decreases the chance by 7.5% per level.
+The second is the [Delectable Scent](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Delectable-Scent) and [Rotten Stench](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Rotten-Stench) effects. [Delectable Scent](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Delectable-Scent) increases the chance by 7.5% per level and [Rotten Stench](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Rotten-Stench) decreases the chance by 7.5% per level.
 # Pet Rallying
 If a player is successfully eaten, any nearby pets than can will be immediately aggro'd onto their predators regardless of whether or not they were targeting another mobs previously.
