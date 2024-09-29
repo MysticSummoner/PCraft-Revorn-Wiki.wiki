@@ -5,6 +5,7 @@
 
 # Major Bugfix
 - Fixed an issue where Piglin Royals could never spawn as male
+- Fixed an issue that made it so Cornflower Vinemaidens couldn’t spawn
 
 # Vinemaiden Changes
 - Fixed an issue where a Vinemaiden would gain a missing texture if a Wither attacked it while buried
