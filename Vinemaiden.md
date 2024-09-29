@@ -31,7 +31,7 @@ To be tamed, Vinemaidens must meet 3 criteria:
 * The player must right click them with Bonemeal
 If all three of these are met, the Vinemaiden will be tamed. From there the player can right click her to cycle between modes of Following, Wandering, and Waiting. Right clicking them with Bonemeal will consume that Bonemeal and generate an item matching their foliage disguiuse (flower/sweet berry/mushroom).
 
-If a player has the Delicious Scent effect and
+If a player has the [Delectable Scent](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Delectable-Scent) effect and sneak + right clicks a Vinemaiden they have tamed, they will feed themselves to it. Be careful though as they cannot control their acids and will begin to digest you if you do not feed them a Neutralizing Water first.
 
 # Variants
 ### Flower
