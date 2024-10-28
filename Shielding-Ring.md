@@ -1,4 +1,4 @@
-![A Shielding Ring applying its shield to a Piglin Royal](https://c10.patreonusercontent.com/4/patreon-media/p/post/112779569/45fd6abca6de402294376c955ad194ce/eyJxIjoxMDAsIndlYnAiOjB9/1.png?token-time=1728604800&token-hash=c4YdQYBI-kyy9XxCyS2clmbefrbJU44Tlhb098mMQGk%3D)
+![A Shielding Ring applying its shield to a Piglin Royal](https://i.postimg.cc/W4f3SwLr/Wiki-Shielding-Ring.png)
 # Stats
 ### Main
 * Health: 20
