@@ -18,7 +18,7 @@
 
 # Vinemaiden Changes
 * Vinemaidens can now be reproduced with seedlings, doing so will shed all of their weight, but they will keep the stat gains they had. Gaining weight after will no longer increase their stats.
-* While in Creative, using Golden Bone Meal on an untamed Vinemaiden will 
+* While in Creative, using Golden Bone Meal on an untamed Vinemaiden will tame them
 
 # General Changes
 * WG no longer increases the following stats:
