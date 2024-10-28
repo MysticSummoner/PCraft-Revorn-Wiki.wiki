@@ -27,3 +27,6 @@
   * Max Acids Rate
 * WG no longer gives 1-2 extra struggles needed, only 1
 * Hyperdense Porkchop now correctly applies wg stat boosts
+
+# Bugfixes
+* Added a fix that should hopefully allow Zombies to be spawned with a spawn egg in locations they previously would insta-despawn in 
