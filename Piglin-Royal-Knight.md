@@ -6,14 +6,14 @@
 * Attack Damage: 5
 * Movement Speed: 0.32 (fast)
 ### Swallowing
-* Base Swallow Chance: 12% - 20% (+5% per WG)
-* Swallow Threshold: 0% - 5% (-5% per WG)
-* Health Modifier: 1.25 (+0.05 per WG)
+* Base Swallow Chance: 28% - 34% (+5% per WG)
+* Swallow Threshold: -8% - 0% (-5% per WG)
+* Health Modifier: 1.5 (+0.05 per WG)
 ### Digestion
-* Difficult Struggle Chance: 15% - 25% (+10% per WG)
-* Struggles Needed: 7 - 12 (+1 per WG)
-* Initial Acids Rate: 4 
-* Max Acids Rate: 12
+* Difficult Struggle Chance: 23% - 40% (+10% per WG)
+* Struggles Needed: 9 - 12 (+1 per WG)
+* Initial Acids Rate: 4.4 
+* Max Acids Rate: 13.6
 * Acid Rate Increment: 0.04/tick
 
 # Drops
