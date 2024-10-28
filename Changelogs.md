@@ -2,7 +2,7 @@
 ### 
 
 # Past Changelogs
-*
+* [2.2.2](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Changelog-2.2.2)
 * [2.2.1](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Changelog-2.2.1)
 * [2.2.0](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Changelog-2.2.0)
 * [2.1.1](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Changelog-2.1.1)
