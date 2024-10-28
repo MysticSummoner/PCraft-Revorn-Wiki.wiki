@@ -1,5 +1,5 @@
 # Potion of Fragrance
-![Potion of Fragrance](https://i.postimg.cc/0yyP3KCC/Wiki-Cake.png)
+![Potion of Fragrance](https://i.postimg.cc/gkNPvkPL/Wiki-Inv5.png)
 # Effect
 Mobs with this effect will have their health threshold on attempts to be eaten decreased by 7.5% per level and swallow chance increased by 7.5% per level. The effects of this potion are inversed against Zombies.
 
@@ -7,4 +7,4 @@ This potion's duration can be increased with redstone and its effect can be stre
 # Recipe
 Ingredients: Cake, Awkward Potion
 
-![Potion of Fragrance Recipe](https://c10.patreonusercontent.com/4/patreon-media/p/post/112800945/463c4dc79e384093b9bc0aed13af35b2/eyJxIjoxMDAsIndlYnAiOjB9/1.png?token-time=1728691200&token-hash=-sXKydgUDD4Qi8ANx7PEkzG62g4op6ZFIkaJD7bxEMQ%3D)
+![Potion of Fragrance Recipe](https://i.postimg.cc/0yyP3KCC/Wiki-Cake.png)
