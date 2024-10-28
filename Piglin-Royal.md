@@ -44,7 +44,7 @@ At 65% health and 35% health, the Royal will knock back any nearby players and t
 # Bartering
 If a player is wearing a Piglin Talisman and approaches a Piglin Royal without them being angered, they will be given an Attuned Binding Ring. Bringing a barterable mob to the Castle Remnant and using the ring on them will feed them to the Royal. If the player ever needs more Attuned Binding Rings, they just need to right click the Royal with a gold ingot to convert it. Once the mob is digested, the Piglin Royal will grant the player a special item.
 
-Bartering with Royals follows 5 long progression chain. The first four are normal, with the third giving an additional reward of a Bejeweled Upgrade Template. After the fourth, the Royal will request a max weight gain Zombie. They can still be bartered like normal during this time with other mobs, but feeding them the Zombie they want will reward the player with their very own tamed Piglin Royal Knight.
+Bartering with Royals follows 5 long progression chain. The first four are normal, with the third giving an additional reward of a Bejeweled Upgrade Template. After the fourth, the Royal will request a max weight gain Zombie. They can still be bartered like normal during this time with other mobs, but feeding them the Zombie they want will reward the player with their very own tamed [Piglin Royal Knight](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Piglin-Royal-Knight).
 
 The possible rewards from bartering with the Royal are:
 * 1 Netherite Ingot (3%)
