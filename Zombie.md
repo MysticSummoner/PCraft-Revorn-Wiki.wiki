@@ -27,3 +27,5 @@ The Zombie is a hostile Overworld predator. Only female variants can be found cu
 
 # Variants
 Some Zombies have a chance to spawn with Iron (10%), Gold (5%), or Diamond (1%) belly piercings and will keep these forever.
+
+During the month of October, Zombies have a 10% chance to spawn as a special variant with red eyes, referencing the mob's original eye color.
