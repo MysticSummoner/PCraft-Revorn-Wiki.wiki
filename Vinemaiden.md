@@ -34,7 +34,7 @@ If all three of these are met, the Vinemaiden will be tamed. From there the play
 If a player has the [Delectable Scent](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Delectable-Scent) effect and sneak + right clicks a Vinemaiden they have tamed, they will feed themselves to it. Be careful though as they cannot control their acids and will begin to digest you if you do not feed them a [Neutralizing Water](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Neutralizing-Water) first.
 
 # Reproduction
-Once a Vinemaiden reaches its max weight gain state, it can be reproduced using Golden Bone Meal. If the Vinemaiden was not tamed, it can still be reproduced if it has the [Glowberry High](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Glowberry-High) effect. This will create a Vinemaiden Seedling and shed all of the weight from the Vinemaiden that created it. This will not reset the Vinemaiden's stat gains from gaining weight, but it will not get any more stat increases from gaining weight back.
+Once a Vinemaiden reaches its max weight gain state, it can be reproduced using Golden Bone Meal. If the Vinemaiden was not tamed, it can still be reproduced if it has the [Glowberry High](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Glowberry-High) effect. This will create a [Vinemaiden Seedling](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Vinemaiden-Seedling) and shed all of the weight from the Vinemaiden that created it. This will not reset the Vinemaiden's stat gains from gaining weight, but it will not get any more stat increases from gaining weight back.
 
 # Variants
 ### Flower
