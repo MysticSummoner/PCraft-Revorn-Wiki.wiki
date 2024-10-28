@@ -1,0 +1,3 @@
+![Hyperdense Porkchop](https://i.postimg.cc/ZqgfmXzq/Wiki-Inv13.png)
+# Use
+This item is gotten by beginning to barter with a Piglin Royal. You will always get 1-2 for free, then any additional ones gotten will need to be obtained by right clicking the Royal with a gold ingot. As long as a Piglin Royal is not angered, bringing a feedable mob near the royal and right clicking the mob will cause it to be dragged up by the right towards the royal. Read more about Piglin Royal Bartering on its page.
