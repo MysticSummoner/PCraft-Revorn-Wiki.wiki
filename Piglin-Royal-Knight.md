@@ -1,4 +1,4 @@
-![Zombie Girl](https://i.postimg.cc/L4PXBPyY/Wiki-Zombie.png)
+![Zombie Girl](https://i.postimg.cc/8CCchn3N/Piglin-Royal-Knight.png)
 # Stats
 ### Main
 * Health: 32
