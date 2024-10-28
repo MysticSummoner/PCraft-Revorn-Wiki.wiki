@@ -5,6 +5,6 @@ Right clicking a tamed [Piglin Royal Knight](https://github.com/MysticSummoner/P
 Ingredients: Golden Chestplate, Gold Block, And 2 Wool
 
 ![Golden Piglin Armor Kit Recipe](https://i.postimg.cc/Qx0Jsvpr/Wiki-Gold-Armor.png)
-Ingredients: Bejeweled Smithing Template, Piglin Might Talisman, Netherite Ingot
+Ingredients: Bejeweled Smithing Template, Golden Piglin Armor Kit, Netherite Ingot
 
 ![Netherite Piglin Armor Kit Recipe](https://i.postimg.cc/QCgSpt9B/Wiki-Piglin-Armor.png)
