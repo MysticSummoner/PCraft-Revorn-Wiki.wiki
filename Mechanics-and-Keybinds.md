@@ -8,4 +8,4 @@ This page details some of the Important Mechanics and Keybinds in the Mod
 * [Struggling](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Struggling)
 * [Digestion](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Digestion)
 * [Stomach Storage](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Stomach-Storage)
-* Weight Gain
+* [Weight Gain](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Weight-Gain)
