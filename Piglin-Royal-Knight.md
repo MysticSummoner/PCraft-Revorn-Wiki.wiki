@@ -1,4 +1,4 @@
-![Zombie Girl](https://i.postimg.cc/8CCchn3N/Piglin-Royal-Knight.png)
+
 # Stats
 ### Main
 * Health: 32
@@ -35,4 +35,5 @@ The Piglin Royal Knight has 4 behavior modes that can be set by right clicking w
 If a player has the [Delectable Scent](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Delectable-Scent) effect and sneak + right clicks a Piglin Royal Knight they have tamed, they will feed themselves to it. Be careful though as they cannot control their acids and will begin to digest you if you do not feed them a [Neutralizing Water](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Neutralizing-Water) first.
 
 # Armor
+![Armored Piglin Royal Knights](https://i.postimg.cc/8CCchn3N/Piglin-Royal-Knight.png)
 Piglin Royal Knights can be equipped with Piglin Armor. Gold decreases damage taken by 15%, while Netherite decreases damage taken by 30% and increases the Piglin Royal Knight's damage dealt by 3. Their current armor can be removed by right clicking with shears.
