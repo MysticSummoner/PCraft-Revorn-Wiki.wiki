@@ -23,7 +23,7 @@
 The Piglin Royal Knight is a neutral/hostile Nether predator. They spawn in Royal Castle Remnants alongside Piglin Royals and will be attack the player on sight unless they have a Piglin Talisman. 
 
 # Taming
-A tamed Piglin Royal Knight can be obtained by bartering with a Piglin Royal. This takes 4 animal mobs, and then a final max wg Zombie to achieve, afterwards, the Royal will spawn a Piglin Royal Knight that is tamed to the player.
+A tamed Piglin Royal Knight can be obtained by bartering with a Piglin Royal. This takes 4 animal mobs, and then a finally max weight gain Zombie to achieve, afterwards, the Royal will spawn a Piglin Royal Knight that is tamed to the player.
 
 The Piglin Royal Knight has 4 behavior modes that can be set by right clicking with an empty hand:
 * Following
