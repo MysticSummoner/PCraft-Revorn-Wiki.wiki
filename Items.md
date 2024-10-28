@@ -9,3 +9,4 @@ PCraft currently has 3 items
 * [Piglin Talismans](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Piglin-Talismans)
 
 ### Creative Only
+* [Hyperdense Porkchop](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Hyperdense-Porkchop)
