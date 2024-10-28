@@ -44,3 +44,7 @@ Vinemaidens that spawn in [Old Growth Spruce and Pine Taigas](https://minecraft.
 ### Mushroom
 ![Red Mushroom Vinemaiden](https://i.postimg.cc/j2ySxVWQ/Wiki-Vinemaiden-2.png)
 Vinemaidens that spawn in [Mushroom Fields](https://minecraft.wiki/w/Mushroom_Fields) spawn as red or brown mushrooms. Bonemealing them will drop their respective Mushrooms. Vinemaidens of any kind will not hunt Mooshrooms.
+
+### Wither Rose
+![Wither Rose Vinemaiden](https://i.postimg.cc/4NZ9YwJN/Wiki-Vinemaiden-5.png)
+Vinemaidens, regardless of type, will transform into a wither rose variant if attacked by a Wither. These vinemaidens have a natural 50% damage resistance to attacks from the Wither and are immune to the Wither effect. During October, these Vinemaidens have a 3% chance to spawn naturally.
