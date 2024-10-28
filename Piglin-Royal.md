@@ -1,4 +1,4 @@
-![Piglin Royal with two Piglin Brutes](https://i.postimg.cc/50YtrQbr/Wiki-Piglin-Royal.png)
+![Piglin Royal](https://i.postimg.cc/x1Mh60wP/Rendition-Piglin-Royal.png)
 # Stats
 ### Main
 * Health: 150
@@ -28,6 +28,7 @@
 * 7-23 Leather
 
 # Description
+![Piglin Royal with two Piglin Brutes](https://i.postimg.cc/50YtrQbr/Wiki-Piglin-Royal.png)
 The Piglin Royal is a boss mob found in Royal Castle Remnants in the Nether. Players that are within 20 blocks of one will gain Piglin's Decree, making them unable to place any blocks and unable to mine any blocks normally found in the castle remnants. Similar to Piglin Brutes, the Piglin Royal does not care if a player is wearing gold or not and will instantly aggro when they get close enough. A Piglin Royal that has been aggro'd will be permanently aggro'd and will never stop acting like a player is present. The Piglin Royal has a natural 25% damage reduction to non-melee attacks to it and becomes completely immune to non-melee damage once it is under half health.
 
 # Abilities
