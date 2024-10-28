@@ -32,6 +32,8 @@ The Piglin Royal Knight has 4 behavior modes that can be set by right clicking w
 * Guarding
   * While guarding, Piglin Royal knights will patrol a 20 block radius, attacking any monsters they see as long as they are above 20% health. They will do their best to return to their radius if they are not currently targeting a mob.
 
+Tamed Piglin Royal Knights can be fed golden apples to heal them.
+
 If a player has the [Delectable Scent](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Delectable-Scent) effect and sneak + right clicks a Piglin Royal Knight they have tamed, they will feed themselves to it. Be careful though as they cannot control their acids and will begin to digest you if you do not feed them a [Neutralizing Water](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Neutralizing-Water) first.
 
 # Armor
