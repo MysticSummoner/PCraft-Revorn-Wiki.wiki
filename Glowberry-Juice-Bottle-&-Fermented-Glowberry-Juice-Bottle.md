@@ -1,4 +1,4 @@
-![Glowberry Juice Bottles](https://c10.patreonusercontent.com/4/patreon-media/p/post/112800945/939a00c50bad47b7b3c9752be0e10b23/eyJxIjoxMDAsIndlYnAiOjB9/1.png?token-time=1728691200&token-hash=k4OuVj7eelR9LMIro0EO3TzEsmZtiD8fY4P4rH28nHU%3D)
+![Glowberry Juice Bottles](https://i.postimg.cc/Cx2TQP5F/Wiki-Inv9.png)
 # Use
 Glowberry Juice Bottles do not have any use besides being fermented into Fermented Glowberry Juice bottles. This is done by placing them in a [Glowberry Fermentation Barrel](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Glowberry-Fermentation-Barrel).
 
