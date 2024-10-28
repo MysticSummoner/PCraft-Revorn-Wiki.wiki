@@ -8,6 +8,7 @@
 * [Weight Gain](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Weight-Gain)
 ## [Mobs](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Mobs)
 ### Hostile
+* [Piglin Royal Knight](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Piglin-Royal-Knight)
 * [Vinemaiden](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Vinemaiden)
 * [Zombie](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Zombie)
 ### Bosses
