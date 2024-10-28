@@ -11,16 +11,16 @@
   * Bone Meal, accelerates 18.75 seconds (1/128) per one used
   * Golden Bone Meal, accelerates 5 min (1/8) per one used
 
-New Mechanics: Spooky October Mechanics
+# New Mechanics: Spooky October Mechanics
 * If the computer's calendar shows that is October, some different mechanics will take into effect
 * Vinemaidens gain a natural 3% chance to become a Wither Rose variant, regardless of spawn location
 * Zombies gain a 10% chance to spawn as a red eyed variant
 
-Vinemaiden Changes
+# Vinemaiden Changes
 * Vinemaidens can now be reproduced with seedlings, doing so will shed all of their weight, but they will keep the stat gains they had. Gaining weight after will no longer increase their stats.
 * While in Creative, using Golden Bone Meal on an untamed Vinemaiden will 
 
-General Changes
+# General Changes
 * WG no longer increases the following stats:
   * Acid Rate Incriment
   * Initial Acids Rate
