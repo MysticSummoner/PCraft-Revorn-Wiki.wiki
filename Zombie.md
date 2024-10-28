@@ -1,4 +1,4 @@
-![Zombie Girl](https://c10.patreonusercontent.com/4/patreon-media/p/post/112779569/fce9171250fd48a887571ed2b658d3d1/eyJxIjoxMDAsIndlYnAiOjB9/1.png?token-time=1728604800&token-hash=dH6ZHk32y1_pRk_Nxu_7HKD8pdDbz29b3yZQs31Bsko%3D)
+![Zombie Girl](https://i.postimg.cc/L4PXBPyY/Wiki-Zombie.png)
 # Stats
 ### Main
 * Health: 20
