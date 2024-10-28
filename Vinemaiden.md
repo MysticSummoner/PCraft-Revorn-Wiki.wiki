@@ -1,4 +1,4 @@
-![Vinemaiden](https://i.postimg.cc/d1b0cQ0V/Wiki-Vinemaiden-1.png)
+![Vinemaiden]()
 # Stats
 ### Main
 * Health: 30
