@@ -1,8 +1,10 @@
 ![Zombie Girl](https://i.postimg.cc/L4PXBPyY/Wiki-Zombie.png)
 # Stats
 ### Main
-* Health: 20
+* Health: 32
 * Natural Armor: 4 (+5 per WG)
+* Attack Damage: 5
+* Movement Speed: 0.32 (fast)
 ### Swallowing
 * Base Swallow Chance: 12% - 20% (+5% per WG)
 * Swallow Threshold: 0% - 5% (-5% per WG)
