@@ -9,10 +9,10 @@
 * Health Modifier: 1.25 (+0.05 per WG)
 ### Digestion
 * Difficult Struggle Chance: 15% - 25% (+10% per WG)
-* Struggles Needed: 7 - 12 (+1 - +2 per WG)
-* Initial Acids Rate: 4 (+0.75 per WG)
-* Max Acids Rate: 12 (+1.5 per WG)
-* Acid Rate Increment: 0.04/tick (+0.01/tick per WG)
+* Struggles Needed: 7 - 12 (+1 per WG)
+* Initial Acids Rate: 4 
+* Max Acids Rate: 12
+* Acid Rate Increment: 0.04/tick
 
 # Drops
 ### Common
