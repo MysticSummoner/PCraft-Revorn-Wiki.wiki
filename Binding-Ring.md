@@ -1,4 +1,4 @@
-![Binding Ring](https://c10.patreonusercontent.com/4/patreon-media/p/post/112779569/f642772449174826b3f45888fcd862e5/eyJxIjoxMDAsIndlYnAiOjB9/1.png?token-time=1728604800&token-hash=eu5l-ZGSYdR-v7nm1nKK-cJ94t8-W_TMxe_2APzXCss%3D)
+![Binding Ring](https://i.postimg.cc/NjDL2wdd/Wiki-Binding-Ring.png)
 # Stats
 ### Main
 * Health: 10
