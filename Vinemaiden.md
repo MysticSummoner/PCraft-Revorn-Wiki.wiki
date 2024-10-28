@@ -38,6 +38,7 @@ Once a Vinemaiden reaches its max weight gain state, it can be reproduced using 
 
 # Variants
 ### Flower
+![Vinemaiden](https://i.postimg.cc/K8wwN1pj/Wiki-Vinemaiden-4.png)
 Vinemaidens can spawn as any flower type that naturally spawns, except for tulips. The biome they spawn in determines what type of flowers they can be disguised as. [Meadows](https://minecraft.wiki/w/Meadow) and [Flower Forests](https://minecraft.wiki/w/Flower_Forest) will will spawn Vinemaidens disguised as Poppies, Dandelions, Azure Bluets, Oxeye Daises, and Cornflowers (with Lilies of the Valley only spawning in Flower Forests). [Swamps](https://minecraft.wiki/w/Swamp) will only spawn Blue Orchid Variants. Any biomes that are not in the Vinemaiden's natural spawning biomes will only spawn Poppy, Dandelion, and Allium variants.
 
 ### Sweet Berry
