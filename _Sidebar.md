@@ -10,6 +10,7 @@
 ### Hostile
 * [Piglin Royal Knight](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Piglin-Royal-Knight)
 * [Vinemaiden](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Vinemaiden)
+  * [Vinemaiden Seedling](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Vinemaiden-Seedling)
 * [Zombie](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Zombie)
 ### Bosses
 * [Piglin Royal](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Piglin-Royal)
