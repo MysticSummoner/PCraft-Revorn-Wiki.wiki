@@ -6,5 +6,6 @@ PCraft currently has 3 items
 * [Glowberry Juice Bottle & Fermented Glowberry Juice Bottle](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Glowberry-Juice-Bottle-&-Fermented-Glowberry-Juice-Bottle)
 * [Neutralizing Water](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Neutralizing-Water)
 * [Piglin Royal Knight Armor](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Piglin-Royal-Knight-Armor)
+* [Piglin Talismans](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Piglin-Talismans)
 
 ### Creative Only
