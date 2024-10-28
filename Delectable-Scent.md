@@ -1,5 +1,5 @@
 # Potion of Fragrance
-![Potion of Fragrance](https://c10.patreonusercontent.com/4/patreon-media/p/post/112800945/10b0da1f62714590832d72b787c9ef98/eyJxIjoxMDAsIndlYnAiOjB9/1.png?token-time=1728691200&token-hash=l6kmS1B0jBEKwb1Y7LtHB_kzNlahkViA4NYpkBgVKQ0%3D)
+![Potion of Fragrance](https://i.postimg.cc/0yyP3KCC/Wiki-Cake.png)
 # Effect
 Mobs with this effect will have their health threshold on attempts to be eaten decreased by 7.5% per level and swallow chance increased by 7.5% per level. The effects of this potion are inversed against Zombies.
 
