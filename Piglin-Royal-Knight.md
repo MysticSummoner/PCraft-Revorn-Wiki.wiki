@@ -36,4 +36,4 @@ If a player has the [Delectable Scent](https://github.com/MysticSummoner/PCraft-
 
 # Armor
 ![Armored Piglin Royal Knights](https://i.postimg.cc/8CCchn3N/Piglin-Royal-Knight.png)
-Piglin Royal Knights can be equipped with Piglin Armor. Gold decreases damage taken by 15%, while Netherite decreases damage taken by 30% and increases the Piglin Royal Knight's damage dealt by 3. Their current armor can be removed by right clicking with shears.
+Piglin Royal Knights can be equipped with [Piglin Royal Knight Armor](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Piglin-Royal-Knight-Armor). Gold decreases damage taken by 15%, while Netherite decreases damage taken by 30% and increases the Piglin Royal Knight's damage dealt by 3. Their current armor can be removed by right clicking with shears.
