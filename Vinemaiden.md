@@ -1,4 +1,4 @@
-![Vinemaiden](https://i.postimg.cc/phBvDH8w/Wiki-Vinemaiden-1.png)
+![Vinemaiden](https://i.postimg.cc/8CCchn3N/Piglin-Royal-Knight.png)
 # Stats
 ### Main
 * Health: 30
