@@ -1,4 +1,4 @@
-![Zombie Girl](https://i.postimg.cc/L4PXBPyY/Wiki-Zombie.png)
+![Zombie](https://i.postimg.cc/mDV0Rhr3/Rendition-Zombie.png)
 # Stats
 ### Main
 * Health: 20
@@ -26,6 +26,7 @@
 The Zombie is a hostile Overworld predator. Only female variants can be found currently. Being a common enemy, the zombie doesn't pose much of a threat, though be careful not to underestimate her as that can be a quick way to find yourself wobbling on her hips. 
 
 # Variants
+![Zombie Girl](https://i.postimg.cc/L4PXBPyY/Wiki-Zombie.png)
 Some Zombies have a chance to spawn with Iron (10%), Gold (5%), or Diamond (1%) belly piercings and will keep these forever.
 
 During the month of October, Zombies have a 10% chance to spawn as a special variant with red eyes, referencing the mob's original eye color.
