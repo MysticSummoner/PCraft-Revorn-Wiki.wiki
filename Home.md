@@ -2,6 +2,9 @@
 ## NOTICE
 PCraft relies on [Geckolib](https://www.curseforge.com/minecraft/mc-mods/geckolib) and [Curios API](https://www.curseforge.com/minecraft/mc-mods/curios)! The mod will not function without either of these!
 
+## THIS WIKI IS NOT UP TO DATE WITH 3.0.0 YET!
+I am currently working on updating things
+
 ## Main Pages
 * [Mechanics and Keybinds](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Mechanics-and-Keybinds)
 * [Mobs](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Mobs)
