@@ -30,6 +30,3 @@
 
 # Bugfixes
 * Added a fix that should hopefully allow Zombies to be spawned with a spawn egg in locations they previously would insta-despawn in 
-
-
-(Shh ignore me, Im a secret test addition :3 )
