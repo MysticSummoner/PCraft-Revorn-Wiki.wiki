@@ -14,6 +14,8 @@
 * [Zombie](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Zombie)
 ### Bosses
 * [Piglin Royal](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Piglin-Royal)
+  * [Binding Ring](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Binding-Ring) (Non-Pred)
+  * [Shielding Ring](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Shielding-Ring) (Non-Pred)
 ## Other
 ### [Items](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Items)
 ### [Blocks](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Blocks)
