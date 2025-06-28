@@ -1,4 +1,4 @@
-PCraft revorn adds various items, block(s), and potion effects to Minecraft. This page serves as a directory to navigate between categories that encompass any physical additions to the game that are not mobs or technical changes.
+This page details all of the Materials and Effects in the Mod
 
 # Materials & Effects
 ### [Items](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Items)
