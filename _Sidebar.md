@@ -23,9 +23,9 @@
 
 
 ## [Materials & Effects](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Materials-&-Effects)
-* ### [Items](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Items)
-* ### [Blocks](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Blocks)
-* ### [Potion Effects](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Potion-Effects)
+*  **[Items](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Items)**
+*  **[Blocks](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Blocks)**
+*  **[Potion Effects](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Potion-Effects)**
 
 
 ## [Changelogs](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Changelogs)
