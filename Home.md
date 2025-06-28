@@ -1,10 +1,19 @@
-# Welcome to the PCraft-Revorn-Wiki!
-## NOTICE
-PCraft relies on [Geckolib](https://www.curseforge.com/minecraft/mc-mods/geckolib) and [Curios API](https://www.curseforge.com/minecraft/mc-mods/curios)! The mod will not function without either of these!
 
-## THIS WIKI IS NOT UP TO DATE WITH 3.0.0 YET!
-I am currently working on updating things
+<!-- Header with welcome and logo -->
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/1d43771f-30aa-494e-af5d-51558f54e9d2" />
+</p>
+</br>
 
+# NOTICE
+⚠️ PCraft relies on [Geckolib](https://www.curseforge.com/minecraft/mc-mods/geckolib) and [Curios API](https://www.curseforge.com/minecraft/mc-mods/curios)! 
+<br/>&emsp;&emsp; The mod will not function without either of these!
+
+⚠️ THIS WIKI IS NOT UP TO DATE WITH 3.0.0+ YET! 
+<br/>&emsp;&emsp; I am currently working on updating things
+
+
+<br/><br/>
 ## Main Pages
 * [Mechanics and Keybinds](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Mechanics-and-Keybinds)
 * [Mobs](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Mobs)
