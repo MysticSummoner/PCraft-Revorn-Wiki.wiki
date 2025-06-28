@@ -28,6 +28,5 @@
 * ### [Potion Effects](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Potion-Effects)
 
 
-## Technical
-### [Changelogs](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Changelogs)
+## [Changelogs](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Changelogs)
 * Latest Release: [2.3.0](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Changelog-2.3.0)
