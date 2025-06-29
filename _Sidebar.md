@@ -33,4 +33,5 @@
 
 
 ## [Changelogs](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Changelogs)
-* Latest Release: [2.3.0](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Changelog-2.3.0)
+* Latest Release: 3.1.1
+<!-- * Latest Release: [2.3.0](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Changelog-2.3.0) -->
