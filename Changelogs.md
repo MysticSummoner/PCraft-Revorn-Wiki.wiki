@@ -1,6 +1,5 @@
 # Current Changelog
-### 3.1.1
-<!-- ### [2.3.0](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Changelog-2.3.0) -->
+### [3.1.1](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Changelog-3.1.1) -->
 
 # Past Changelogs
 * [3.1.0](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Changelog-3.1.0)
