@@ -12,6 +12,9 @@
 ⚠️ THIS WIKI IS NOT UP TO DATE WITH 3.0.0+ YET! 
 <br/>&emsp;&emsp; I am currently working on updating things
 
+❓ Looking for the mod download?
+<br/>&emsp;&emsp; Try 'Changelogs' below for the most recent versions!
+
 
 <br/><br/>
 ## Main Pages
@@ -22,5 +25,5 @@
 * [Potion Effects](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Potion-Effects)
 
 ## Technical Pages
-* [Changelogs](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Changelogs)
+* [Changelogs](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Changelogs) 
   * Most Recent: [3.1.1](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Changelog-3.1.1)
