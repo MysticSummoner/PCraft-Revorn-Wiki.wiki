@@ -1,3 +1,7 @@
+## Foreword
+**Looking to download a specific version of the mod?**
+- For many of the newer versions, each changelog contains a link back to the patreon post where you'll be able to download the .jar! Just select the version, then click the title of the release to be taken to the patreon post for that release!
+
 # Current Changelog
 ### [3.1.1](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Changelog-3.1.1)
 
