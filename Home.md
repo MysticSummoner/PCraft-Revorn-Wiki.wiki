@@ -14,6 +14,7 @@
 
 ❓ Looking for the mod download?
 <br/>&emsp;&emsp; Try 'Changelogs' below for the most recent versions!
+<br/>&emsp;&emsp; Pick one, and then just click the page title for the download
 
 
 <br/><br/>
