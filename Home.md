@@ -27,4 +27,4 @@
 
 ## Technical Pages
 * [Changelogs](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Changelogs) 
-  * Most Recent: [3.1.1](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Changelog-3.1.1)
+  * Most Recent: [3.2.0](https://github.com/MysticSummoner/PCraft-Revorn-Wiki/wiki/Changelog-3.2.0)
