@@ -23,7 +23,21 @@
 * 0-1 Potato
 
 # Description
+_"This ravenous type of zombie has given up_
+_the typical chase for brains. choosing to_
+_devour their meals whole instead._
+_<br/>Their stomachs can certainly be lethal._
+_so keep your distance and ensure they can't_
+_get their hands on any villagers that_
+_you care about."_
+
+*-Excerpt from Pred Guidebook, MysticSummoner*
+<details>
+<summary><sub>Legacy Description</sub></summary>
+<br/>
 The Zombie is a hostile Overworld predator. Only female variants can be found currently. Being a common enemy, the zombie doesn't pose much of a threat, though be careful not to underestimate her as that can be a quick way to find yourself wobbling on her hips. 
+<br/>
+</details>
 
 # Variants
 ![Zombie Girl](https://i.postimg.cc/L4PXBPyY/Wiki-Zombie.png)
